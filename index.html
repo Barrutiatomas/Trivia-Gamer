@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Trivia Interactiva</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="banner-azul">
+        <h1>Desafío Trivia</h1>
+        <p>Pon a prueba tus conocimientos y compite por el primer lugar.</p>
+    </header>
+
+    <main class="card">
+        
+        <section id="pantalla-inicio">
+            <h2>¿Listo para empezar?</h2>
+            <p class="subtitle">Ingresa tu Nickname para comenzar el desafío.</p>
+            
+            <div class="form-group">
+                <input type="text" id="nickname" placeholder="Ej: TuNombre123">
+            </div>
+
+            <div class="button-group">
+                <button type="button" id="btn-comenzar" class="btn-primary">Iniciar Partida</button>
+                <button type="button" id="btn-posiciones" class="btn-secondary">Ver Récords</button>
+            </div>
+
+            <hr class="divider">
+
+            <h3>Tabla de Posiciones</h3>
+            <div class="tabs-group">
+                <button type="button" id="tab-top" class="btn-tab active">🏆 Los Mejores</button>
+                <button type="button" id="tab-general" class="btn-tab btn-secondary">📋 Historial</button>
+            </div>
+
+            <table class="ranking-table">
+                <thead>
+                    <tr>
+                        <th>Rango</th>
+                        <th>Jugador</th>
+                        <th>Score</th>
+                    </tr>
+                </thead>
+                <tbody id="ranking-body">
+                </tbody>
+            </table>
+        </section>
+
+        <section id="pantalla-juego" class="oculto">
+            <div class="header-juego">
+                <span id="info-jugador">Jugador: -</span>
+                <span id="info-puntaje">Puntos: 0</span>
+            </div>
+            
+            <div class="pregunta-contenedor">
+                <h2 id="texto-pregunta">Aquí va el texto de la pregunta que tú agregues</h2>
+            </div>
+
+            <div class="opciones-contenedor" id="contenedor-opciones">
+                <button type="button" class="btn-opcion">Opción A</button>
+                <button type="button" class="btn-opcion">Opción B</button>
+                <button type="button" class="btn-opcion">Opción C</button>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

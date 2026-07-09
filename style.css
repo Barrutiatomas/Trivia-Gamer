@@ -1,0 +1,258 @@
+/* Configuración de fuentes y base */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Fondo de la pantalla general */
+body {
+    background-color: #0b0f19; /* Azul oscuro casi negro */
+    background-image: radial-gradient(circle at 50% 50%, #1e1b4b 0%, #0b0f19 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    gap: 25px;
+    padding: 20px;
+}
+
+/* Clase para ocultar pantallas secundarias */
+.oculto {
+    display: none !important;
+}
+
+/* 1. EL BANNER SUPERIOR (Ahora es un diseño minimalista sin fondo pesado) */
+.banner-azul {
+    background: transparent;
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+}
+
+.banner-azul h1 {
+    font-size: 32px;
+    font-weight: 800;
+    background: linear-gradient(135deg, #6366f1, #a855f7); /* Degradado Violeta/Neón */
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+}
+
+.banner-azul p {
+    color: #94a3b8;
+    font-size: 15px;
+}
+
+/* 2. LA TARJETA CENTRAL (Diseño flotante futurista) */
+.card {
+    background: #111827; /* Gris oscuro texturizado */
+    border: 1px solid #1f2937;
+    padding: 40px 30px;
+    border-radius: 24px; /* Esquinas súper redondeadas y modernas */
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), 
+                0 0 50px rgba(99, 102, 241, 0.05); /* Brillo sutil de fondo */
+    width: 100%;
+    max-width: 500px;
+}
+
+h2 {
+    color: #f8fafc;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.subtitle {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* 3. INPUT DE TEXTO (Estilo cápsula de neón) */
+.form-group input {
+    width: 100%;
+    padding: 16px 20px;
+    background-color: #1f2937;
+    border: 2px solid #374151;
+    border-radius: 14px;
+    color: #ffffff;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+    margin-bottom: 30px;
+}
+
+.form-group input::placeholder {
+    color: #4b5563;
+}
+
+.form-group input:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 15px rgba(99, 102, 241, 0.3);
+    background-color: #111827;
+}
+
+/* 4. LAYOUT DE BOTONES */
+.button-group, .tabs-group {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Botón Principal (Llamativo) */
+.btn-primary {
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+    color: white;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.5);
+}
+
+/* Botón Secundario (Apagado pero elegante) */
+.btn-secondary {
+    background-color: #1f2937;
+    color: #94a3b8;
+    border: 1px solid #374151;
+}
+
+.btn-secondary:hover {
+    background-color: #374151;
+    color: #ffffff;
+}
+
+/* Pestañas del Ranking */
+.btn-tab {
+    padding: 10px 20px;
+    font-size: 13px;
+    background-color: #1f2937;
+    color: #94a3b8;
+}
+
+.btn-tab.active {
+    background: #a855f7;
+    color: white;
+    box-shadow: 0 4px 12px rgba(168, 85, 247, 0.3);
+}
+
+/* Línea divisoria moderna */
+.divider {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #374151, transparent);
+    margin: 30px 0;
+}
+
+h3 {
+    color: #f1f5f9;
+    font-size: 18px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* 5. TABLA DE POSICIONES (Estilo minimalista oscuro) */
+.ranking-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 8px; /* Separa las filas para que parezcan tarjetas individuales */
+}
+
+.ranking-table th {
+    color: #64748b;
+    padding: 8px 16px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    text-align: left;
+}
+
+.ranking-table td {
+    padding: 14px 16px;
+    color: #e2e8f0;
+    font-size: 14px;
+    background-color: #1f2937;
+}
+
+/* Redondear esquinas de las filas individuales */
+.ranking-table tr td:first-child {
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    font-weight: bold;
+    color: #a855f7; /* Color destacado para el puesto */
+}
+
+.ranking-table tr td:last-child {
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    font-weight: bold;
+    color: #10b981; /* Verde neón para los puntos */
+}
+
+/* === PANTALLA DE JUEGO MODO OSCURO === */
+.header-juego {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    color: #94a3b8;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 1px dashed #374151;
+}
+
+.pregunta-contenedor {
+    margin-bottom: 35px;
+}
+
+.pregunta-contenedor h2 {
+    text-align: left;
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+.opciones-contenedor {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Botones de respuestas de la trivia */
+.btn-opcion {
+    width: 100%;
+    padding: 18px;
+    background-color: #1f2937;
+    color: #e2e8f0;
+    border: 2px solid #374151;
+    border-radius: 14px;
+    text-align: left;
+    font-weight: 500;
+}
+
+.btn-opcion:hover {
+    background-color: #2563eb; /* Se vuelve azul brillante al pasar el mouse */
+    border-color: #3b82f6;
+    color: #ffffff;
+    transform: translateX(4px); /* Sutil efecto de desplazamiento */
+}
