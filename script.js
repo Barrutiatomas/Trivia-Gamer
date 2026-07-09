@@ -170,5 +170,36 @@ function alternarPestanas(activa, inactiva) {
     inactiva.classList.remove('active');
     inactiva.classList.add('btn-secondary');
 }
+
+// ==========================================================================
+// CONTROL DE ADMINISTRADOR: LIMPIAR RANKING
+// ==========================================================================
+
+const btnLimpiar = document.getElementById('btn-limpiar');
+
+// Tu contraseña secreta (Cámbiala por la que tú quieras)
+const CONTRASENA_SECRETA = "admin123"; 
+
+btnLimpiar.addEventListener('click', () => {
+    // Le pedimos la clave al usuario mediante una ventana flotante
+    const claveIngresada = prompt("Controles de Desarrollador: Ingresa la contraseña para borrar el ranking:");
+
+    // Si cancela la ventana o la deja vacía, no hacemos nada
+    if (claveIngresada === null) return;
+
+    // Verificamos si la contraseña es correcta
+    if (claveIngresada === CONTRASENA_SECRETA) {
+        // Vaciamos el arreglo de datos
+        rankingData = [];
+        
+        // Volvemos a pintar la tabla (que ahora mostrará el mensaje de "vacía")
+        actualizarTablaRanking();
+        
+        alert("🚨 El ranking ha sido vaciado con éxito.");
+    } else {
+        alert("❌ Contraseña incorrecta. Acceso denegado.");
+    }
+});
+
 tabTop.addEventListener('click', () => alternarPestanas(tabTop, tabGeneral));
 tabGeneral.addEventListener('click', () => alternarPestanas(tabGeneral, tabTop));

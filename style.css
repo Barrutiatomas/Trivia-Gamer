@@ -256,3 +256,18 @@ h3 {
     color: #ffffff;
     transform: translateX(4px); /* Sutil efecto de desplazamiento */
 }
+
+/* Estilo para el botón de limpiar */
+.btn-danger {
+    background-color: #271c1c;
+    color: #ef4444;
+    border: 1px solid #7f1d1d;
+    padding: 8px 16px;
+    font-size: 13px;
+}
+
+.btn-danger:hover {
+    background-color: #7f1d1d;
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(239, 68, 68, 0.4);
+}
